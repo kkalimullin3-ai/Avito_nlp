@@ -1,0 +1,26 @@
+{
+  "data": {
+    "archive_sha256": "fd01547316c90b6f57f18a015ae4ba2ca44b72132365900a5c03c6a5cfcd7a73",
+    "clean_train": 19859,
+    "val": 3621,
+    "excluded_fold_rubert": 3972
+  },
+  "configuration": {
+    "conversation_seed": 842,
+    "intent_seed": 42,
+    "rubert_seed": 9621,
+    "thresholds": {
+      "Goods": 0.2,
+      "Transport": -0.2,
+      "Realty": -0.6,
+      "Services": -1.6
+    },
+    "python": "3.12.6",
+    "device": "cpu",
+    "time_seconds": 172.69,
+    "using_previously_finetuned_rubert": true,
+    "finetuned_rubert_sha256": "da8036784410bde5624d80eed07b245a5b05c1a84f0964cdbe52e50d5b64bf5f",
+    "base_safetensors_sha256": "d7043ba5c1713847b0c8ae487b3b318d0db03b1db5714889494ed8268b4728c0",
+    "tokenizer_sha256": "53b4c2826a7c212e34f4c1ba0c81b119039145dab0f57a4600df9ffea9bbc0b9"
+  }
+}
